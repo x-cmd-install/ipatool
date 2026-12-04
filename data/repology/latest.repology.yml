@@ -112,6 +112,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: ipatool
+  visiblename: ipatool
+  version: 2.8.1
+  origversion: null
+  status: newest
+  summary: Command-line tool that allows searching and downloading app packages (known as ipa files) from the iOS App Store
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: ipatool
   visiblename: ipatool
