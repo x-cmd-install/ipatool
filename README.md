@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,588 · **Forks**: 1,121 · **Open issues**: 435 · **Contributors**: 36
+- **Stars**: 12,597 · **Forks**: 1,123 · **Open issues**: 435 · **Contributors**: 36
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 15 | 0 | 17 | 14 | 18 |
-| last60d | 2026-10-06 | 3 | 23 | 0 | 37 | 14 | 29 |
-| 90d | 2026-09-06 | 4 | 60 | 0 | 66 | 14 | 70 |
-| last180d | 2026-06-08 | 8 | 74 | 0 | 100 | 14 | 86 |
-| 360d | 2025-12-10 | 10 | 85 | 0 | 138 | 14 | 103 |
-| last720d | 2024-12-15 | 13 | 101 | 0 | 211 | 15 | 132 |
+| 30d | 2026-11-06 | 2 | 15 | 0 | 16 | 14 | 3 |
+| last60d | 2026-10-07 | 3 | 22 | 0 | 37 | 14 | 22 |
+| 90d | 2026-09-07 | 4 | 60 | 0 | 65 | 14 | 45 |
+| last180d | 2026-06-09 | 8 | 74 | 0 | 100 | 14 | 86 |
+| 360d | 2025-12-11 | 10 | 85 | 0 | 138 | 14 | 103 |
+| last720d | 2024-12-16 | 13 | 101 | 0 | 211 | 15 | 132 |
 
 ## Release assets
 
@@ -82,6 +82,15 @@ Lowest-scoring checks:
 | [ipatool-2.8.1-windows-arm64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-windows-arm64.tar.gz) | 24.1 MiB | `native/win/arm64` |
 | [ipatool-2.8.1-windows-arm64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-windows-arm64.tar.gz.sha256sum) | 65 B | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/ipatool). **7** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.8.1` | ✅ latest |
+| Nix unstable | `2.8.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for ipatool lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ipatool` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +100,4 @@ Install metadata for ipatool lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:25:17Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:07:23Z._
