@@ -14,11 +14,11 @@ x install ipatool
 
 ## 代码洞察
 
-合计: **103,599** 行代码（覆盖前 5 种语言、共 **335** 个文件）。
+合计: **103,809** 行代码（覆盖前 5 种语言、共 **335** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 103,563 | 821 | 9,891 | 332 |
+| Go | 103,773 | 823 | 9,941 | 332 |
 | Sh | 36 | 6 | 7 | 2 |
 | Markdown | 0 | 63 | 28 | 1 |
 
@@ -40,47 +40,47 @@ x install ipatool
 
 ## 发布
 
-- **最新版本**: `v2.8.2` (2026-12-20)
-- **最近提交**: 2026-12-19
+- **最新版本**: `v2.8.3` (2026-12-21)
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 12,838 · **Fork**: 1,139 · **开放 issue**: 440 · **贡献者**: 36
+- **Star**: 12,861 · **Fork**: 1,141 · **开放 issue**: 440 · **贡献者**: 36
 
 ## 累计统计
 
-- **发布数**: 42 · **已合并 PR**: 204 · **开放 PR**: 0 · **已关闭 issue**: 432 · **开放 issue**: 8 · **提交数**: 305
+- **发布数**: 43 · **已合并 PR**: 205 · **开放 PR**: 0 · **已关闭 issue**: 433 · **开放 issue**: 7 · **提交数**: 306
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 15 | 0 | 9 | 1 | 15 |
-| last60d | 2026-10-22 | 3 | 30 | 0 | 42 | 3 | 33 |
-| 90d | 2026-09-22 | 4 | 51 | 0 | 63 | 3 | 57 |
-| last180d | 2026-06-24 | 9 | 88 | 0 | 108 | 3 | 101 |
-| 360d | 2025-12-26 | 11 | 100 | 0 | 149 | 3 | 117 |
-| last720d | 2024-12-31 | 14 | 115 | 0 | 221 | 4 | 147 |
+| 30d | 2026-11-22 | 2 | 16 | 0 | 10 | 0 | 16 |
+| last60d | 2026-10-23 | 4 | 31 | 0 | 41 | 2 | 34 |
+| 90d | 2026-09-23 | 5 | 52 | 0 | 62 | 2 | 58 |
+| last180d | 2026-06-25 | 10 | 89 | 0 | 109 | 2 | 102 |
+| 360d | 2025-12-27 | 12 | 101 | 0 | 150 | 2 | 118 |
+| last720d | 2025-01-01 | 15 | 116 | 0 | 222 | 3 | 148 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [ipatool-2.8.2-ios-arm64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.2/ipatool-2.8.2-ios-arm64.tar.gz) | 17.4 MiB | `native/linux/arm64` |
-| [ipatool-2.8.2-ios-arm64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.2/ipatool-2.8.2-ios-arm64.tar.gz.sha256sum) | 65 B | `other` |
-| [ipatool-2.8.2-linux-amd64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.2/ipatool-2.8.2-linux-amd64.tar.gz) | 24.7 MiB | `native/linux/x64` |
-| [ipatool-2.8.2-linux-amd64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.2/ipatool-2.8.2-linux-amd64.tar.gz.sha256sum) | 65 B | `native/linux/x64` |
-| [ipatool-2.8.2-linux-arm64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.2/ipatool-2.8.2-linux-arm64.tar.gz) | 23.2 MiB | `native/linux/arm64` |
-| [ipatool-2.8.2-linux-arm64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.2/ipatool-2.8.2-linux-arm64.tar.gz.sha256sum) | 65 B | `native/linux/arm64` |
-| [ipatool-2.8.2-macos-amd64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.2/ipatool-2.8.2-macos-amd64.tar.gz) | 26.4 MiB | `native/darwin/x64` |
-| [ipatool-2.8.2-macos-amd64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.2/ipatool-2.8.2-macos-amd64.tar.gz.sha256sum) | 65 B | `native/darwin/x64` |
-| [ipatool-2.8.2-macos-arm64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.2/ipatool-2.8.2-macos-arm64.tar.gz) | 25.0 MiB | `native/darwin/arm64` |
-| [ipatool-2.8.2-macos-arm64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.2/ipatool-2.8.2-macos-arm64.tar.gz.sha256sum) | 65 B | `native/darwin/arm64` |
-| [ipatool-2.8.2-windows-amd64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.2/ipatool-2.8.2-windows-amd64.tar.gz) | 25.9 MiB | `native/win/x64` |
-| [ipatool-2.8.2-windows-amd64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.2/ipatool-2.8.2-windows-amd64.tar.gz.sha256sum) | 65 B | `native/win/x64` |
-| [ipatool-2.8.2-windows-arm64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.2/ipatool-2.8.2-windows-arm64.tar.gz) | 24.3 MiB | `native/win/arm64` |
-| [ipatool-2.8.2-windows-arm64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.2/ipatool-2.8.2-windows-arm64.tar.gz.sha256sum) | 65 B | `native/win/arm64` |
+| [ipatool-2.8.3-ios-arm64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-ios-arm64.tar.gz) | 17.4 MiB | `native/linux/arm64` |
+| [ipatool-2.8.3-ios-arm64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-ios-arm64.tar.gz.sha256sum) | 65 B | `other` |
+| [ipatool-2.8.3-linux-amd64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-linux-amd64.tar.gz) | 24.7 MiB | `native/linux/x64` |
+| [ipatool-2.8.3-linux-amd64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-linux-amd64.tar.gz.sha256sum) | 65 B | `native/linux/x64` |
+| [ipatool-2.8.3-linux-arm64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-linux-arm64.tar.gz) | 23.2 MiB | `native/linux/arm64` |
+| [ipatool-2.8.3-linux-arm64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-linux-arm64.tar.gz.sha256sum) | 65 B | `native/linux/arm64` |
+| [ipatool-2.8.3-macos-amd64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-macos-amd64.tar.gz) | 26.3 MiB | `native/darwin/x64` |
+| [ipatool-2.8.3-macos-amd64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-macos-amd64.tar.gz.sha256sum) | 65 B | `native/darwin/x64` |
+| [ipatool-2.8.3-macos-arm64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-macos-arm64.tar.gz) | 25.0 MiB | `native/darwin/arm64` |
+| [ipatool-2.8.3-macos-arm64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-macos-arm64.tar.gz.sha256sum) | 65 B | `native/darwin/arm64` |
+| [ipatool-2.8.3-windows-amd64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-windows-amd64.tar.gz) | 25.9 MiB | `native/win/x64` |
+| [ipatool-2.8.3-windows-amd64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-windows-amd64.tar.gz.sha256sum) | 65 B | `native/win/x64` |
+| [ipatool-2.8.3-windows-arm64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-windows-arm64.tar.gz) | 24.3 MiB | `native/win/arm64` |
+| [ipatool-2.8.3-windows-arm64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-windows-arm64.tar.gz.sha256sum) | 65 B | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -91,4 +91,4 @@ ipatool 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:34:05Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:37:29Z._
