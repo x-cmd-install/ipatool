@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,861 · **Forks**: 1,141 · **Open issues**: 440 · **Contributors**: 36
+- **Stars**: 12,879 · **Forks**: 1,144 · **Open issues**: 441 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 205 · **Open PRs**: 0 · **Closed issues**: 433 · **Open issues**: 7 · **Commits**: 306
+- **Releases**: 43 · **Merged PRs**: 205 · **Open PRs**: 0 · **Closed issues**: 433 · **Open issues**: 8 · **Commits**: 306
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 16 | 0 | 10 | 0 | 16 |
-| last60d | 2026-10-23 | 4 | 31 | 0 | 41 | 2 | 34 |
-| 90d | 2026-09-23 | 5 | 52 | 0 | 62 | 2 | 58 |
-| last180d | 2026-06-25 | 10 | 89 | 0 | 109 | 2 | 102 |
-| 360d | 2025-12-27 | 12 | 101 | 0 | 150 | 2 | 118 |
-| last720d | 2025-01-01 | 15 | 116 | 0 | 222 | 3 | 148 |
+| 30d | 2026-11-23 | 2 | 16 | 0 | 9 | 1 | 16 |
+| last60d | 2026-10-24 | 4 | 31 | 0 | 40 | 3 | 34 |
+| 90d | 2026-09-24 | 5 | 52 | 0 | 60 | 3 | 58 |
+| last180d | 2026-06-26 | 10 | 89 | 0 | 109 | 3 | 102 |
+| 360d | 2025-12-28 | 12 | 101 | 0 | 148 | 3 | 118 |
+| last720d | 2025-01-02 | 15 | 116 | 0 | 222 | 4 | 148 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for ipatool lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:37:28Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:59:48Z._
