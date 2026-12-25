@@ -46,7 +46,7 @@ x install ipatool
 
 ## 流行度
 
-- **Star**: 12,896 · **Fork**: 1,145 · **开放 issue**: 441 · **贡献者**: 36
+- **Star**: 12,913 · **Fork**: 1,146 · **开放 issue**: 441 · **贡献者**: 36
 
 ## 累计统计
 
@@ -56,12 +56,12 @@ x install ipatool
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 16 | 0 | 9 | 1 | 16 |
-| last60d | 2026-10-25 | 4 | 31 | 0 | 37 | 3 | 34 |
-| 90d | 2026-09-25 | 5 | 52 | 0 | 60 | 3 | 58 |
-| last180d | 2026-06-27 | 10 | 89 | 0 | 109 | 3 | 102 |
-| 360d | 2025-12-29 | 12 | 101 | 0 | 148 | 3 | 118 |
-| last720d | 2025-01-03 | 15 | 116 | 0 | 221 | 4 | 148 |
+| 30d | 2026-11-25 | 2 | 16 | 0 | 9 | 1 | 16 |
+| last60d | 2026-10-26 | 4 | 31 | 0 | 37 | 3 | 34 |
+| 90d | 2026-09-26 | 5 | 52 | 0 | 59 | 3 | 58 |
+| last180d | 2026-06-28 | 10 | 89 | 0 | 109 | 3 | 102 |
+| 360d | 2025-12-30 | 12 | 101 | 0 | 148 | 3 | 118 |
+| last720d | 2025-01-04 | 15 | 116 | 0 | 221 | 4 | 148 |
 
 ## Release 资产
 
@@ -82,6 +82,15 @@ x install ipatool
 | [ipatool-2.8.3-windows-arm64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-windows-arm64.tar.gz) | 24.3 MiB | `native/win/arm64` |
 | [ipatool-2.8.3-windows-arm64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-windows-arm64.tar.gz.sha256sum) | 65 B | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/ipatool) 上共有 **16** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**11** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.8.3` | ✅ latest |
+| Nix unstable | `2.8.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 ipatool 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `ipatool` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -91,4 +100,4 @@ ipatool 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T07:01:36Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T07:04:37Z._
