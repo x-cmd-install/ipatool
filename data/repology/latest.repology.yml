@@ -14,8 +14,8 @@
   srcname: ipatool-bin
   binname: ipatool-bin
   visiblename: ipatool-bin
-  version: 2.8.1
-  origversion: 2.8.1-1
+  version: 2.8.3
+  origversion: 2.8.3-1
   status: newest
   summary: Command-line tool that allows you to search for iOS, iPadOS, tvOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app packages.
   maintainers:
@@ -27,12 +27,12 @@
   visiblename: ipatool
   version: 2.8.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Search the App Store and download IPA or macOS PKG app packages.
 - repo: homebrew
   srcname: ipatool
   visiblename: ipatool
-  version: 2.8.1
+  version: 2.8.3
   origversion: null
   status: newest
   summary: CLI tool for searching and downloading app packages from the iOS App Store
@@ -49,7 +49,7 @@
   visiblename: ipatool
   version: 2.8.1
   origversion: null
-  status: newest
+  status: outdated
   summary: CLI for searching and downloading iOS app packages from the App Store
   maintainers:
     - therealketo@github
@@ -117,7 +117,7 @@
   visiblename: ipatool
   version: 2.8.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Command-line tool that allows searching and downloading app packages (known as ipa files) from the iOS App Store
   maintainers:
     - fallback-mnt-nix@repology
@@ -128,7 +128,7 @@
   visiblename: ipatool
   version: 2.8.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Command-line tool that allows searching and downloading app packages (known as ipa files) from the iOS App Store
   maintainers:
     - fallback-mnt-nix@repology
@@ -138,8 +138,32 @@
   subrepo: main
   binname: ipatool
   visiblename: ipatool
-  version: 2.8.1
+  version: 2.8.3
   origversion: null
   status: newest
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: ipatool
+  binname: ipatool
+  visiblename: ipatool
+  version: 2.3.2
+  origversion: 2.3.2-1
+  status: outdated
+  summary: Command-line tool that allows searching and downloading app packages (known as ipa files) from the iOS App Store
+  maintainers:
+    - aliu@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: ipatool-bin
+  binname: ipatool-bin
+  visiblename: ipatool-bin
+  version: 2.8.3
+  origversion: 2.8.3-1
+  status: newest
+  summary: Command-line tool that allows you to search for iOS, iPadOS, tvOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app packages.
+  maintainers:
+    - zxp19821005@aur
   licenses:
     - MIT
