@@ -14,11 +14,11 @@ x install ipatool
 
 ## Code insight
 
-Total: **103,809** lines of code across **335** files in the top 5 languages.
+Total: **104,158** lines of code across **337** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 103,773 | 823 | 9,941 | 332 |
+| Go | 104,122 | 832 | 10,036 | 334 |
 | Sh | 36 | 6 | 7 | 2 |
 | Markdown | 0 | 63 | 28 | 1 |
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.8.3` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-25
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 12,913 · **Forks**: 1,146 · **Open issues**: 441 · **Contributors**: 36
+- **Stars**: 12,924 · **Forks**: 1,148 · **Open issues**: 441 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 205 · **Open PRs**: 0 · **Closed issues**: 433 · **Open issues**: 8 · **Commits**: 306
+- **Releases**: 43 · **Merged PRs**: 206 · **Open PRs**: 0 · **Closed issues**: 434 · **Open issues**: 7 · **Commits**: 307
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 16 | 0 | 9 | 1 | 16 |
-| last60d | 2026-10-26 | 4 | 31 | 0 | 37 | 3 | 34 |
-| 90d | 2026-09-26 | 5 | 52 | 0 | 59 | 3 | 58 |
-| last180d | 2026-06-28 | 10 | 89 | 0 | 109 | 3 | 102 |
-| 360d | 2025-12-30 | 12 | 101 | 0 | 148 | 3 | 118 |
-| last720d | 2025-01-04 | 15 | 116 | 0 | 221 | 4 | 148 |
+| 30d | 2026-11-26 | 2 | 17 | 0 | 9 | 0 | 17 |
+| last60d | 2026-10-27 | 4 | 32 | 0 | 37 | 2 | 35 |
+| 90d | 2026-09-27 | 5 | 53 | 0 | 59 | 2 | 59 |
+| last180d | 2026-06-29 | 10 | 90 | 0 | 110 | 2 | 103 |
+| 360d | 2025-12-31 | 12 | 102 | 0 | 149 | 2 | 119 |
+| last720d | 2025-01-05 | 15 | 117 | 0 | 222 | 3 | 149 |
 
 ## Release assets
 
@@ -82,15 +82,6 @@ Lowest-scoring checks:
 | [ipatool-2.8.3-windows-arm64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-windows-arm64.tar.gz) | 24.3 MiB | `native/win/arm64` |
 | [ipatool-2.8.3-windows-arm64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-windows-arm64.tar.gz.sha256sum) | 65 B | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **16** distros on [repology.org](https://repology.org/project/ipatool). **4** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.8.3` | ✅ latest |
-| Nix unstable | `2.8.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for ipatool lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ipatool` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +91,4 @@ Install metadata for ipatool lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:04:35Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:58:07Z._

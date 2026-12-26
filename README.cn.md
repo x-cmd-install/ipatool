@@ -14,11 +14,11 @@ x install ipatool
 
 ## 代码洞察
 
-合计: **103,809** 行代码（覆盖前 5 种语言、共 **335** 个文件）。
+合计: **104,158** 行代码（覆盖前 5 种语言、共 **337** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 103,773 | 823 | 9,941 | 332 |
+| Go | 104,122 | 832 | 10,036 | 334 |
 | Sh | 36 | 6 | 7 | 2 |
 | Markdown | 0 | 63 | 28 | 1 |
 
@@ -41,27 +41,27 @@ x install ipatool
 ## 发布
 
 - **最新版本**: `v2.8.3` (2026-12-21)
-- **最近提交**: 2026-12-21
+- **最近提交**: 2026-12-25
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 12,913 · **Fork**: 1,146 · **开放 issue**: 441 · **贡献者**: 36
+- **Star**: 12,924 · **Fork**: 1,148 · **开放 issue**: 441 · **贡献者**: 36
 
 ## 累计统计
 
-- **发布数**: 43 · **已合并 PR**: 205 · **开放 PR**: 0 · **已关闭 issue**: 433 · **开放 issue**: 8 · **提交数**: 306
+- **发布数**: 43 · **已合并 PR**: 206 · **开放 PR**: 0 · **已关闭 issue**: 434 · **开放 issue**: 7 · **提交数**: 307
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 16 | 0 | 9 | 1 | 16 |
-| last60d | 2026-10-26 | 4 | 31 | 0 | 37 | 3 | 34 |
-| 90d | 2026-09-26 | 5 | 52 | 0 | 59 | 3 | 58 |
-| last180d | 2026-06-28 | 10 | 89 | 0 | 109 | 3 | 102 |
-| 360d | 2025-12-30 | 12 | 101 | 0 | 148 | 3 | 118 |
-| last720d | 2025-01-04 | 15 | 116 | 0 | 221 | 4 | 148 |
+| 30d | 2026-11-26 | 2 | 17 | 0 | 9 | 0 | 17 |
+| last60d | 2026-10-27 | 4 | 32 | 0 | 37 | 2 | 35 |
+| 90d | 2026-09-27 | 5 | 53 | 0 | 59 | 2 | 59 |
+| last180d | 2026-06-29 | 10 | 90 | 0 | 110 | 2 | 103 |
+| 360d | 2025-12-31 | 12 | 102 | 0 | 149 | 2 | 119 |
+| last720d | 2025-01-05 | 15 | 117 | 0 | 222 | 3 | 149 |
 
 ## Release 资产
 
@@ -82,15 +82,6 @@ x install ipatool
 | [ipatool-2.8.3-windows-arm64.tar.gz](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-windows-arm64.tar.gz) | 24.3 MiB | `native/win/arm64` |
 | [ipatool-2.8.3-windows-arm64.tar.gz.sha256sum](https://github.com/majd/ipatool/releases/download/v2.8.3/ipatool-2.8.3-windows-arm64.tar.gz.sha256sum) | 65 B | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/ipatool) 上共有 **16** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**11** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.8.3` | ✅ latest |
-| Nix unstable | `2.8.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 ipatool 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `ipatool` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -100,4 +91,4 @@ ipatool 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T07:04:37Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:58:08Z._
