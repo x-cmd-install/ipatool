@@ -14,11 +14,11 @@ x install ipatool
 
 ## Code insight
 
-Total: **104,158** lines of code across **337** files in the top 5 languages.
+Total: **104,718** lines of code across **341** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 104,122 | 832 | 10,036 | 334 |
+| Go | 104,682 | 849 | 10,145 | 338 |
 | Sh | 36 | 6 | 7 | 2 |
 | Markdown | 0 | 63 | 28 | 1 |
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.8.3` (2026-12-21)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-30
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 12,962 · **Forks**: 1,157 · **Open issues**: 441 · **Contributors**: 36
+- **Stars**: 12,976 · **Forks**: 1,161 · **Open issues**: 444 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 206 · **Open PRs**: 0 · **Closed issues**: 434 · **Open issues**: 7 · **Commits**: 307
+- **Releases**: 43 · **Merged PRs**: 209 · **Open PRs**: 1 · **Closed issues**: 437 · **Open issues**: 7 · **Commits**: 310
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 17 | 0 | 9 | 0 | 17 |
-| last60d | 2026-10-30 | 4 | 32 | 0 | 36 | 2 | 35 |
-| 90d | 2026-09-30 | 5 | 49 | 0 | 57 | 2 | 51 |
-| last180d | 2026-07-02 | 10 | 88 | 0 | 110 | 2 | 101 |
-| 360d | 2026-01-03 | 12 | 102 | 0 | 149 | 2 | 119 |
-| last720d | 2025-01-08 | 15 | 116 | 0 | 221 | 3 | 149 |
+| 30d | 2026-11-30 | 2 | 20 | 1 | 11 | 0 | 20 |
+| last60d | 2026-10-31 | 4 | 35 | 1 | 39 | 2 | 38 |
+| 90d | 2026-10-01 | 5 | 48 | 1 | 60 | 2 | 54 |
+| last180d | 2026-07-03 | 10 | 90 | 1 | 113 | 2 | 104 |
+| 360d | 2026-01-04 | 12 | 105 | 1 | 152 | 2 | 122 |
+| last720d | 2025-01-09 | 15 | 119 | 1 | 224 | 3 | 152 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for ipatool lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:02:26Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:31:23Z._
